@@ -1,7 +1,10 @@
 # Ubuntu 16.04 (mint, desktop)
+
  - per-requisites: git, cmake,  
+
  - OpenCL: `sudo apt-get install ocl-icd-opencl-dev`, add C++ 1.2 bindings `sudo wget https://www.khronos.org/registry/OpenCL/api/2.1/cl.hpp -O /usr/include/CL/cl.hpp`
- - Boost: `sudo apt-get install libboost-all-dev`, upgrade to the newest version: download sources: `wget -O boost_1_69_0.tar.gz https://dl.bintray.com/boostorg/release/1.69.0/source/boost_1_69_0.tar.gz`, `unpack tar xzvf boost_1_69_0.tar.gz` and build `./bootstrap.sh --prefix=/usr/` and `` 
+
+ - Boost: `sudo apt-get install libboost-all-dev`, upgrade to the newest version: download sources: `wget -O boost_1_69_0.tar.gz https://dl.bintray.com/boostorg/release/1.69.0/source/boost_1_69_0.tar.gz`, `unpack tar xzvf boost_1_69_0.tar.gz` and build `./bootstrap.sh --prefix=/usr/` and `./b2` finally install `sudo ./b2 install` 
 
  1 Clone repository `git clone https://github.com/gcielniak/OpenCL-Tutorials.git`
 
