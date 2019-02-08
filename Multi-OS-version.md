@@ -34,7 +34,7 @@ Tested on OS X El Captain.
     * add C++ bindings (v1.2) [more details here](https://rageandqq.github.io/blog/2018/03/09/opencl-mac-cpp.html)
 
 * Boost
-    * install boost using Homebrew: `brew install git boost`
+    * install boost using Homebrew: `brew install boost`
 
 # Tutorials
 
