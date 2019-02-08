@@ -1,8 +1,9 @@
-# Linux - Building Instructions
+# Building Instructions
 
+## Linux
 Tested on a mint Ubuntu 16.04, desktop version.
 
-## Prerequisites:
+### Prerequisites:
 
 * Tools
  ** git, cmake : `sudo apt-get install git cmake`  
@@ -19,7 +20,23 @@ Tested on a mint Ubuntu 16.04, desktop version.
   *** build `cd boost_1_69_0`, `./bootstrap.sh --prefix=/usr/` and `./b2`. You can use `./b2 -j number_of_cores` for faster compilation.
   *** and install `sudo ./b2 install`
 
-## Tutorials
+## macOS
+Tested on OS X El Captain.
+
+### Prerequisites:
+
+* Tools
+ ** install a package manager Homebrew: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. More info of what (Homebrew)[https://brew.sh/] is.
+ ** git, cmake : `brew install git cmake`  
+
+* OpenCL
+ ** Open CL is already installed on macOS.
+ ** add C++ bindings (v1.2) (more details here)[https://rageandqq.github.io/blog/2018/03/09/opencl-mac-cpp.html]
+
+* Boost
+ ** `brew install git boost`
+
+# Tutorials
 
 * clone repository `git clone https://github.com/gcielniak/OpenCL-Tutorials.git`
 * change the branch to multi_os `git checkout multi_os`
