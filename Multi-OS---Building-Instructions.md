@@ -1,6 +1,6 @@
 # Tutorials
 
-To build the tutorials you will first need to setup your environment - see instructions below for your OS. In addition to your compiler, you will need: git, cmake, opencl and boost.
+To build the tutorials you will first need to setup your environment - see instructions below for your OS. In addition to your compiler, you will need: Git, CMake, OpenCL and Boost.
 
 When the environment is ready, follow these instructions:
 * clone repository `git clone https://github.com/gcielniak/OpenCL-Tutorials.git`
