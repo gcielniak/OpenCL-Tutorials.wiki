@@ -43,7 +43,7 @@ Tested on a mint Ubuntu 16.04, desktop version.
    * add environmental variables so that CMake can locate your new Boost installation: `BOOST_INCLUDEDIR=/usr/local/include`, `BOOST_LIBRARYDIR=/usr/local/lib`. 
 
 ## macOS
-Tested on OS X El Captain. OpenCL is already installed on maxOS.
+Tested on OS X El Captain. OpenCL is already installed on macOS.
 
 * Tools
     * install Homebrew package manager: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. More info on what [Homebrew](https://brew.sh/) is.
