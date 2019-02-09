@@ -34,13 +34,13 @@ Tested on a mint Ubuntu 16.04, desktop version.
 * OpenCL
    * install development files: `sudo apt-get install ocl-icd-opencl-dev`
 
-* Boost (this is a potentially dangerous step if your other software (e.g. ROS) depends on standard version of Boost)
-   * install development files: `sudo apt-get install libboost-all-dev`
-   * upgrade to the newest version containing the Compute library (has to be >= 1.61)
+* Boost
+   * install a Boost version containing the Compute library (has to be >= 1.61)
        * download sources: `wget -O boost_1_69_0.tar.gz https://dl.bintray.com/boostorg/release/1.69.0/source/boost_1_69_0.tar.gz`
        * unpack `tar xzvf boost_1_69_0.tar.gz`
-       * build `cd boost_1_69_0`, `./bootstrap.sh --prefix=/usr/` and `./b2`. You can use `./b2 -j number_of_cores` for faster compilation.
+       * build `cd boost_1_69_0`, `./bootstrap.sh --prefix=/usr/local` and `./b2`. You can use `./b2 -j number_of_cores` for faster compilation.
        * and install `sudo ./b2 install`
+   * set environment variables: `BOOST_INCLUDEDIR=/usr/local/include`, `BOOST_LIBRARYDIR=/usr/local/lib`
 
 ## macOS
 Tested on OS X El Captain. OpenCL is already installed on maxOS.
