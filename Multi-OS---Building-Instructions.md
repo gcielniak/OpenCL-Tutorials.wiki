@@ -5,7 +5,7 @@ To build the tutorials you will first need to setup your environment - see instr
 When the environment is ready, follow these instructions:
 * clone repository `git clone https://github.com/gcielniak/OpenCL-Tutorials.git`
 * change the branch to multi_os `git checkout multi_os`
-* build: `mkdir build & cd build`, `cmake ..`, `make` 
+* build: `mkdir build & cd build`, `cmake ..`, `make`
 
 Each tutorial has a separate directory with executables, kernels and other files.
 
@@ -29,13 +29,12 @@ Tested on Windows 10.
 Tested on a mint Ubuntu 16.04, desktop version.
 
 * Tools
-   * git, cmake : `sudo apt-get install git cmake`  
+   * install Git and CMake: `sudo apt-get install git cmake`  
 
 * OpenCL
    * install development files: `sudo apt-get install ocl-icd-opencl-dev`
-   * add C++ bindings (v1.2): `sudo wget https://www.khronos.org/registry/OpenCL/api/2.1/cl.hpp -O /usr/include/CL/cl.hpp`
 
-* Boost
+* Boost (this is a potentially dangerous step if your other software (e.g. ROS) depends on standard version of Boost)
    * install development files: `sudo apt-get install libboost-all-dev`
    * upgrade to the newest version containing the Compute library (has to be >= 1.61)
        * download sources: `wget -O boost_1_69_0.tar.gz https://dl.bintray.com/boostorg/release/1.69.0/source/boost_1_69_0.tar.gz`
@@ -44,16 +43,12 @@ Tested on a mint Ubuntu 16.04, desktop version.
        * and install `sudo ./b2 install`
 
 ## macOS
-Tested on OS X El Captain.
+Tested on OS X El Captain. OpenCL is already installed on maxOS.
 
 * Tools
     * install Homebrew package manager: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`. More info on what [Homebrew](https://brew.sh/) is.
-    * install git and cmake using Hombebrew : `brew install git cmake`  
-
-* OpenCL
-    * Open CL is already installed on macOS. 
-    * add C++ bindings (v1.2) [more details here](https://rageandqq.github.io/blog/2018/03/09/opencl-mac-cpp.html)
+    * install Git and CMake using Hombebrew : `brew install git cmake`  
 
 * Boost
-    * install boost using Homebrew: `brew install boost`
+    * install Boost using Homebrew: `brew install boost`
 
