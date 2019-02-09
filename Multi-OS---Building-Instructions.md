@@ -40,7 +40,7 @@ Tested on a mint Ubuntu 16.04, desktop version.
        * unpack `tar xzvf boost_1_69_0.tar.gz`
        * build `cd boost_1_69_0`, `./bootstrap.sh --prefix=/usr/local` and `./b2`. You can use `./b2 -j number_of_cores` for faster compilation.
        * and install `sudo ./b2 install`
-   * set environment variables: `BOOST_INCLUDEDIR=/usr/local/include`, `BOOST_LIBRARYDIR=/usr/local/lib`
+   * add environmental variables so that CMake can locate your new Boost installation: `BOOST_INCLUDEDIR=/usr/local/include`, `BOOST_LIBRARYDIR=/usr/local/lib`. 
 
 ## macOS
 Tested on OS X El Captain. OpenCL is already installed on maxOS.
